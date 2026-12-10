@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Luis 👋
 
-<!--
-**LuiSeidan/LuiSeidan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer from Argentina. I build fast, accessible web interfaces with React and TypeScript, and I'm growing toward product engineering: owning features end to end, from the UI to the data behind it.
 
-Here are some ideas to get you started:
+Open to remote roles with teams in the US, Canada and the UK.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔨 Currently
+Building an e-commerce storefront with Next.js (App Router, Server Components), deployed on Vercel
+Learning backend with TypeScript: Node.js, PostgreSQL and Drizzle
+Next up: applied AI (AI SDK, semantic search) and an MCP server for Tiendanube stores
+🧰 Stack
+
+Daily: React · TypeScript · JavaScript · HTML · CSS
+Learning: Next.js · Node.js · PostgreSQL · Vercel AI SDK
+
+📫 Find me
+
+LinkedIn · Spanish (native) · English
